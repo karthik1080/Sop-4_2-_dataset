@@ -1,0 +1,86 @@
+{
+  "experiment": "resnet18_clean",
+  "model": "resnet18",
+  "images": "clean",
+  "synthetic_in_training": false,
+  "epochs": 15,
+  "acc_mean": 0.8870020429009193,
+  "acc_std": 0.03227747087368362,
+  "acc_1view_mean": 0.8779877425944841,
+  "acc_1view_std": 0.03748759716821789,
+  "macro_f1_mean": 0.7789963121268192,
+  "macro_f1_std": 0.0558866904240088,
+  "macro_f1_1view_mean": 0.7636762179083832,
+  "overall_correct": 392,
+  "overall_n": 442,
+  "per_class": {
+    "broken": {
+      "precision": 0.7857142857142857,
+      "recall": 0.6875,
+      "f1-score": 0.7333333333333333,
+      "support": 16.0
+    },
+    "discolored": {
+      "precision": 0.5833333333333334,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6222222222222222,
+      "support": 21.0
+    },
+    "moisture": {
+      "precision": 0.7872340425531915,
+      "recall": 0.7708333333333334,
+      "f1-score": 0.7789473684210526,
+      "support": 48.0
+    },
+    "normal": {
+      "precision": 0.9664179104477612,
+      "recall": 0.9522058823529411,
+      "f1-score": 0.9592592592592593,
+      "support": 272.0
+    },
+    "shrivelled": {
+      "precision": 0.797752808988764,
+      "recall": 0.8352941176470589,
+      "f1-score": 0.8160919540229885,
+      "support": 85.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      11,
+      0,
+      2,
+      0,
+      3
+    ],
+    [
+      1,
+      14,
+      1,
+      1,
+      4
+    ],
+    [
+      1,
+      1,
+      37,
+      3,
+      6
+    ],
+    [
+      0,
+      5,
+      3,
+      259,
+      5
+    ],
+    [
+      1,
+      4,
+      4,
+      5,
+      71
+    ]
+  ],
+  "train_minutes_total": 67.34753621021908
+}

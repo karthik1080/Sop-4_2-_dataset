@@ -1,0 +1,8 @@
+experiment,model,images,synthetic,accuracy_%,macro_F1,accuracy_1view_%,F1_broken,F1_discolored,F1_moisture,F1_normal,F1_shrivelled,compared_with,McNemar_p,only_reference_right,only_this_right
+resnet18_clean,resnet18,clean,False,88.7 ± 3.2,0.779 ± 0.056,87.8,0.733,0.622,0.779,0.959,0.816,,,,
+effnetb0_clean,effnet_b0,clean,False,91.9 ± 1.1,0.857 ± 0.009,90.7,0.867,0.698,0.813,0.969,0.879,resnet18_clean,0.0201,9.0,23.0
+mobilenetv3_clean,mobilenet_v3,clean,False,91.0 ± 3.0,0.843 ± 0.049,88.9,0.897,0.65,0.759,0.964,0.874,resnet18_clean,0.1433,14.0,24.0
+resnet18_croponly,resnet18,crop,False,90.7 ± 2.6,0.829 ± 0.047,90.3,0.8,0.667,0.821,0.965,0.855,resnet18_clean,0.1628,12.0,21.0
+resnet18_synthetic,resnet18,clean,True,90.7 ± 3.5,0.834 ± 0.035,89.4,0.815,0.681,0.796,0.969,0.852,resnet18_clean,0.049,4.0,13.0
+effnetb0_croponly,effnet_b0,crop,False,91.2 ± 2.2,0.873 ± 0.035,90.0,0.933,0.762,0.82,0.955,0.862,effnetb0_clean,0.7011,15.0,12.0
+effnetb0_synthetic,effnet_b0,clean,True,89.1 ± 2.5,0.817 ± 0.029,89.8,0.857,0.6,0.784,0.956,0.84,effnetb0_clean,0.0169,17.0,5.0

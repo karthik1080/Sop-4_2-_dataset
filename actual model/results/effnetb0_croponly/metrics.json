@@ -1,0 +1,86 @@
+{
+  "experiment": "effnetb0_croponly",
+  "model": "effnet_b0",
+  "images": "crop",
+  "synthetic_in_training": false,
+  "epochs": 15,
+  "acc_mean": 0.9118232890704802,
+  "acc_std": 0.021649509358790134,
+  "acc_1view_mean": 0.9004341164453523,
+  "acc_1view_std": 0.026100807620706955,
+  "macro_f1_mean": 0.8726674910589898,
+  "macro_f1_std": 0.03529883834708286,
+  "macro_f1_1view_mean": 0.8545133753813126,
+  "overall_correct": 403,
+  "overall_n": 442,
+  "per_class": {
+    "broken": {
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1-score": 0.9333333333333333,
+      "support": 16.0
+    },
+    "discolored": {
+      "precision": 0.7619047619047619,
+      "recall": 0.7619047619047619,
+      "f1-score": 0.7619047619047619,
+      "support": 21.0
+    },
+    "moisture": {
+      "precision": 0.7884615384615384,
+      "recall": 0.8541666666666666,
+      "f1-score": 0.82,
+      "support": 48.0
+    },
+    "normal": {
+      "precision": 0.9661654135338346,
+      "recall": 0.9448529411764706,
+      "f1-score": 0.9553903345724907,
+      "support": 272.0
+    },
+    "shrivelled": {
+      "precision": 0.8426966292134831,
+      "recall": 0.8823529411764706,
+      "f1-score": 0.8620689655172413,
+      "support": 85.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      14,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      16,
+      1,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      41,
+      3,
+      4
+    ],
+    [
+      0,
+      4,
+      5,
+      257,
+      6
+    ],
+    [
+      0,
+      1,
+      4,
+      5,
+      75
+    ]
+  ],
+  "train_minutes_total": 145.05953718423842
+}

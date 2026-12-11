@@ -1,0 +1,86 @@
+{
+  "experiment": "mobilenetv3_clean",
+  "model": "mobilenet_v3",
+  "images": "clean",
+  "synthetic_in_training": false,
+  "epochs": 15,
+  "acc_mean": 0.9096527068437181,
+  "acc_std": 0.029865048115670558,
+  "acc_1view_mean": 0.8893258426966291,
+  "acc_1view_std": 0.03541792014815766,
+  "macro_f1_mean": 0.8429777679542181,
+  "macro_f1_std": 0.049139259391068175,
+  "macro_f1_1view_mean": 0.7800426896090181,
+  "overall_correct": 402,
+  "overall_n": 442,
+  "per_class": {
+    "broken": {
+      "precision": 1.0,
+      "recall": 0.8125,
+      "f1-score": 0.896551724137931,
+      "support": 16.0
+    },
+    "discolored": {
+      "precision": 0.6842105263157895,
+      "recall": 0.6190476190476191,
+      "f1-score": 0.65,
+      "support": 21.0
+    },
+    "moisture": {
+      "precision": 0.8461538461538461,
+      "recall": 0.6875,
+      "f1-score": 0.7586206896551724,
+      "support": 48.0
+    },
+    "normal": {
+      "precision": 0.9468085106382979,
+      "recall": 0.9816176470588235,
+      "f1-score": 0.9638989169675091,
+      "support": 272.0
+    },
+    "shrivelled": {
+      "precision": 0.8539325842696629,
+      "recall": 0.8941176470588236,
+      "f1-score": 0.8735632183908046,
+      "support": 85.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      13,
+      0,
+      1,
+      2,
+      0
+    ],
+    [
+      0,
+      13,
+      1,
+      2,
+      5
+    ],
+    [
+      0,
+      2,
+      33,
+      6,
+      7
+    ],
+    [
+      0,
+      2,
+      2,
+      267,
+      1
+    ],
+    [
+      0,
+      2,
+      2,
+      5,
+      76
+    ]
+  ],
+  "train_minutes_total": 71.92948795954386
+}

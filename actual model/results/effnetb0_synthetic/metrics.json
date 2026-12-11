@@ -1,0 +1,86 @@
+{
+  "experiment": "effnetb0_synthetic",
+  "model": "effnet_b0",
+  "images": "clean",
+  "synthetic_in_training": true,
+  "epochs": 15,
+  "acc_mean": 0.8914964249233911,
+  "acc_std": 0.02496767403439073,
+  "acc_1view_mean": 0.8982379979570991,
+  "acc_1view_std": 0.020021308427455215,
+  "macro_f1_mean": 0.8171076322931601,
+  "macro_f1_std": 0.029244775650729863,
+  "macro_f1_1view_mean": 0.8170790376972346,
+  "overall_correct": 394,
+  "overall_n": 442,
+  "per_class": {
+    "broken": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.8571428571428571,
+      "support": 16.0
+    },
+    "discolored": {
+      "precision": 0.5172413793103449,
+      "recall": 0.7142857142857143,
+      "f1-score": 0.6,
+      "support": 21.0
+    },
+    "moisture": {
+      "precision": 0.7755102040816326,
+      "recall": 0.7916666666666666,
+      "f1-score": 0.7835051546391752,
+      "support": 48.0
+    },
+    "normal": {
+      "precision": 0.9626865671641791,
+      "recall": 0.9485294117647058,
+      "f1-score": 0.9555555555555556,
+      "support": 272.0
+    },
+    "shrivelled": {
+      "precision": 0.8452380952380952,
+      "recall": 0.8352941176470589,
+      "f1-score": 0.8402366863905325,
+      "support": 85.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      12,
+      0,
+      2,
+      2,
+      0
+    ],
+    [
+      0,
+      15,
+      1,
+      1,
+      4
+    ],
+    [
+      0,
+      1,
+      38,
+      3,
+      6
+    ],
+    [
+      0,
+      7,
+      4,
+      258,
+      3
+    ],
+    [
+      0,
+      6,
+      4,
+      4,
+      71
+    ]
+  ],
+  "train_minutes_total": 170.91979149182637
+}
